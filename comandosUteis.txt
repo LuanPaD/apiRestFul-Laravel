@@ -1,0 +1,64 @@
+====================================
+COMANDOS PHP ARTISAN - LARAVEL
+====================================
+# INICIAR APLICAÇÃO
+php artisan serve
+- Inicia o servidor local do Laravel.
+====================================
+# API
+
+php artisan make:api
+- Cria estrutura básica para API.
+
+php artisan route:list --path=api
+- Lista as rotas da API.
+
+php artisan make:controller UserController --api
+- Cria controller REST API.
+
+====================================
+
+# BANCO DE DADOS
+
+php artisan migrate
+- Executa as migrations.
+
+php artisan migrate:reset
+- Remove todas as migrations.
+
+php artisan db:seed
+- Popula o banco com dados.
+
+====================================
+
+# REQUESTS (VALIDAÇÃO)
+
+php artisan make:request StoreUserRequest
+- Request para cadastro.
+
+php artisan make:request UpdateUserRequest
+- Request para atualização.
+
+====================================
+
+# RESOURCES
+
+php artisan make:resource UserCollection
+- Formata coleções da API.
+
+php artisan make:resource UserResource
+- Formata resposta individual.
+
+====================================
+
+# ORM DO LARAVEL
+
+Eloquent ORM
+- ORM padrão do Laravel.
+
+Exemplos:
+User::all();
+User::find(1);
+User::create($dados);
+
+====================================
